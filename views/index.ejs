@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>URL Shortener</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+</head>
+<body class="container mt-5">
+
+  <h3 class="text-center mb-4">URL Shortener</h3>
+
+  <form action="/shorten" method="POST" class="form-inline mb-4 justify-content-center">
+    <input type="url" name="fullUrl" class="form-control mr-2 w-75" placeholder="Enter URL" required/>
+    <button class="btn btn-success">Shorten</button>
+  </form>
+
+  <% if (shortUrl) { %>
+    <div class="text-center">
+      <strong>Your Short URL:</strong><br />
+      <a href="<%= shortUrl %>"> <%= shortUrl %></a>
+    </div>
+  <% } %>
+
+</body>
+</html>
